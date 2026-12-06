@@ -36,7 +36,7 @@ Test accuracy after 200 epochs:
 | GCN, 10 layers | 60.6% |
 | GCN, 10 layers + skip connections | 72.2% |
 
-![Test accuracy over epochs](cora_comparison.png)
+![Test accuracy over epochs](figures/cora_comparison.png)
 
 ## Findings
 
